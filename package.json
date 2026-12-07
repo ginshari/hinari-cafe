@@ -1,7 +1,7 @@
 {
   "private": true,
   "name": "hinari-cafe",
-  "version": "2.2.3",
+  "version": "2.2.4",
   "type": "module",
   "scripts": {
     "lint": "eslint .",
@@ -48,6 +48,8 @@
     "vuetify": "~4.3.1"
   },
   "overrides": {
-    "minimatch@9.0.3": "^9.0.7"
+    "readdir-glob": {
+      "minimatch": "^11.0.10"
+    }
   }
 }
