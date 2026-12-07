@@ -7,6 +7,7 @@ VTuber 理原ひなり (ことはら ひなり) さんの非公式ファンサ�
 - `npm run build:vectors`: Workers AI の無料枠を使う。Cloudflare のビルドが毎回実行するので、手元では実行しない
 - D1 への書き込み: 管理画面の保存・削除、`/api/admin/*` への POST・PUT・DELETE
 - main への直接の push: ブランチを切って PR を出す
+- PR のマージ: GitHub Flow で運用しており、レビューとマージは人が行う。Dependabot の PR も同じ
 - `npm audit fix --force`: nuxt・eslint などを古い版に下げようとする (2026-11 時点)
 
 ## 確かめるコマンド
