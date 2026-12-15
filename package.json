@@ -1,7 +1,7 @@
 {
   "private": true,
   "name": "hinari-cafe",
-  "version": "2.2.4",
+  "version": "2.2.5",
   "type": "module",
   "scripts": {
     "lint": "eslint .",
@@ -23,7 +23,7 @@
     "eslint": "^10.15.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-vuetify": "^2.7.3",
-    "nuxt": "^4.6.4",
+    "nuxt": "^4.7.1",
     "postcss-html": "^2.0.1",
     "prettier": "^3.9.10",
     "rollup": "^4.68.7",
@@ -36,7 +36,7 @@
     "stylelint-config-standard-vue": "^2.0.0",
     "tsx": "^4.21.0",
     "typescript": "~5.9.3",
-    "vite": "^8.3.5",
+    "vite": "^8.4.1",
     "vitest": "^5.1.1",
     "vue-tsc": "^3.3.14"
   },
